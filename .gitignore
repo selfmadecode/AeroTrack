@@ -428,3 +428,4 @@ FodyWeavers.xsd
 data/drone_video.*
 # VisDrone dataset
 datasets/
+/outputs/
