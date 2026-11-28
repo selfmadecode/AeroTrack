@@ -1,0 +1,20 @@
+{
+  "video_id": "drone_video_v2_imgsz1280",
+  "video_filename": "drone_video.mov",
+  "video_path": "data/drone_video.mov",
+  "track_log_path": "outputs/drone_video_v2_imgsz1280/drone_video_v2_imgsz1280_track_log_clean.csv",
+  "annotated_video_path": "outputs/drone_video_v2_imgsz1280/drone_video_v2_imgsz1280_tracked_botsort.mp4",
+  "segment_start_seconds": 0.0,
+  "duration_seconds": null,
+  "source_fps": 29.97002997002997,
+  "frames_processed": 2250,
+  "frame_numbering": "1-based within the selected segment",
+  "model_name": "yolo26n.pt",
+  "tracker_config": "C:\\Users\\anyan\\source\\repos\\AeroTrack\\aerotrack_botsort.yaml",
+  "confidence_threshold": 0.08,
+  "image_size": 1280,
+  "camera_motion_path": "outputs/drone_video_v2_imgsz1280/drone_video_v2_imgsz1280_camera_motion.npy",
+  "has_world_coordinates": true,
+  "min_tracklet_frames": 5,
+  "raw_track_log_path": "outputs/drone_video_v2_imgsz1280/drone_video_v2_imgsz1280_track_log.csv"
+}
